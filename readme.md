@@ -93,3 +93,21 @@ G --> H
 H --> I
 I --> J
 ```
+
+### PSEUDO CODE
+```sh
+DECLARE r : INTEGER
+DECLARE phi : REAL
+DECLARE luas : REAL
+DECLARE keliling : REAL
+
+OUTPUT " Masukkan Jari-Jari"
+INPUT r
+IF (r MOD 7) = 0 THEN
+    phi <- 22/7
+ELSE
+    phi <- 3.14
+ENDIF
+luas <- phi * r * r
+keliling <- 2 * phi * r
+```
