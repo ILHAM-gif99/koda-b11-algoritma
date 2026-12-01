@@ -40,6 +40,20 @@ C-->|Tidak|E
 D & E --> F
 ```
 
+### PSEUDO CODE
+
+```sh
+DECLARE Angka : INTEGER
+
+OUTPUT " Masukkan Angka"
+INPUT Angka
+IF (Angka MOD 2) = 0 THEN
+    OUTPUT Angka, " Bilangan Genap"
+ELSE
+    OUTPUT Angka, " Bilangan Ganjil"
+ENDIF
+```
+
 ## Menghitung Luas dan Keliling Lingkaran
 ### DESKRIPTIF
 **Langkah-Langkah**
