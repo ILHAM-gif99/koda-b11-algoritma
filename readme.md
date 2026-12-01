@@ -23,7 +23,8 @@
 **Langkah-Langkah**
 1. Mulai
 2. Masukkan jari jari lingkaran
-3. Siapkan nilai phi
+3. Siapkan nilai phi dengan angka 22 per 7 jika sisa bagi dengan 7 sama dengan 0, atau
+4. jika tidak maka nilai phi 3,14
 4. Kemudian hitung luas lingkaran dengan rumus jari jari lingkaran pangkat 2 di kali nilai phi
 5. Kemudian hitung keliling lingkaran dengan rumus 2 di kali nilai phi di kali jari jari
 6. Tampilkan luas
