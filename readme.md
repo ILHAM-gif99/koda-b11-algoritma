@@ -16,7 +16,7 @@
 **Langkah-Langkah**
 1. Mulai
 2. Masukkan angka
-3. Jika sisa angka habis di bagi 2 == 0, maka
+3. Jika sisa angka habis di bagi 2 = 0, maka
 4. Tampilkan bilangan genap
 5. Jika tidak tampilkan bilangan ganjil
 6. Selesai
@@ -27,7 +27,7 @@
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: lean-l, label: "Masukkan Angka"}
+B@{ shape: lean-l, label: "Angka"}
 C@{ shape: diamond, label: "%2 == 0"}
 D@{ shape: lean-l, label: "Bilangan Genap"}
 E@{ shape: lean-l, label: "Bilangan Ganjil"}
