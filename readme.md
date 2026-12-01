@@ -18,3 +18,14 @@
 4. Jika angka habis di bagi 2 maka bilangan genap
 5. Jika angka tidak habis di bagi 2 maka bilangan ganjil
 6. Selesai
+
+## Menghitung Luas dan Keliling Lingkaran
+**Langkah-Langkah**
+1. Mulai
+2. Masukkan jari jari lingkaran
+3. Siapkan nilai phi
+4. Kemudian hitung luas lingkaran dengan rumus jari jari lingkaran pangkat 2 di kali nilai phi
+5. Kemudian hitung keliling lingkaran dengan rumus 2 di kali nilai phi di kali jari jari
+6. Tampilkan luas
+7. tampilkan keliling
+8. selesai
