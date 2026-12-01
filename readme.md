@@ -11,13 +11,34 @@
 7. Selesai
 
 ## Menentukan bilangan ganjil dan genap
+
+### DESKRIPTIF
 **Langkah-Langkah**
 1. Mulai
-2. Siapkan angka yg ingin di tentukan
-3. Bagi angka dengan 2
-4. Jika angka habis di bagi 2 maka bilangan genap
-5. Jika angka tidak habis di bagi 2 maka bilangan ganjil
+2. Masukkan angka
+3. Jika sisa angka habis di bagi 2 = 0, maka
+4. Tampilkan bilangan genap
+5. Jika tidak tampilkan bilangan ganjil
 6. Selesai
+
+### FLOWCHART
+```mermaid
+
+flowchart LR
+
+A@{ shape: circle, label: "Mulai"}
+B@{ shape: lean-l, label: "Masukkan Nilai"}
+C@{ shape: diamond, label: "%2 == 0"}
+D@{ shape: lean-l, label: "Bilangan Genap"}
+E@{ shape: lean-l, label: "Bilangan Ganjil"}
+F@{ shape: dbl-circ, label: "Selesai"}
+
+A-->B
+B-->C
+C-->|IYA|D
+C-->|TIDAK|E
+D & E --> F
+```
 
 ## Menghitung Luas dan Keliling Lingkaran
 **Langkah-Langkah**
