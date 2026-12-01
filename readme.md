@@ -75,7 +75,7 @@ C-->|Iya|D
 C-->|Tidak|E
 D & E --> F
 F --> G
-D & E --> H
+G --> H
 H --> I
-G & I --> J
+I --> J
 ```
