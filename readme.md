@@ -110,4 +110,7 @@ ELSE
 ENDIF
 luas <- phi * r * r
 keliling <- 2 * phi * r
+
+OUTPUT luas
+OUTPUT keliling
 ```
