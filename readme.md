@@ -41,13 +41,41 @@ D & E --> F
 ```
 
 ## Menghitung Luas dan Keliling Lingkaran
+### DESKRIPTIF
 **Langkah-Langkah**
 1. Mulai
 2. Masukkan jari jari lingkaran
-3. Siapkan nilai phi dengan angka 22 per 7 jika sisa bagi dengan 7 sama dengan 0
+3. Jika nilai jari jari sisa bagi dengan 7 = 0 maka nilai phi 22 per 7
 4. jika tidak maka nilai phi 3,14
 4. Kemudian hitung luas lingkaran dengan rumus jari jari lingkaran pangkat 2 di kali nilai phi
-5. Kemudian hitung keliling lingkaran dengan rumus 2 di kali nilai phi di kali jari jari
-6. Tampilkan luas
+5. Tampilkan luas
+6. Kemudian hitung keliling lingkaran dengan rumus 2 di kali nilai phi di kali jari jari
 7. tampilkan keliling
 8. selesai
+
+### FLOWCHART
+```mermaid
+
+flowchart LR
+
+A@{ shape: circle, label: "Mulai"}
+B@{ shape: lean-l, label: "r"}
+C@{ shape: diamond, label: "%7 == 0"}
+D@{ shape: rect, label: "phi = 22/7"}
+E@{ shape: rect, label: "phi = 3,14"}
+F@{ shape: rect, label: "luas = phi x r^2"}
+G@{ shape: lean-l, label: "luas"}
+H@{ shape: rect, label: "keliling = 2 x phi x r"}
+I@{ shape: lean-l, label: "keliling"}
+J@{ shape: dbl-circ, label: "Selesai"}
+
+A-->B
+B-->C
+C-->|Iya|D
+C-->|Tidak|E
+D & E --> F
+F --> G
+D & E --> H
+H --> I
+G & I --> J
+```
